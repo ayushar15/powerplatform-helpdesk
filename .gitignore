@@ -1,0 +1,3 @@
+# Build output - zips go to GitHub Releases, not the repo
+out/
+*.zip
