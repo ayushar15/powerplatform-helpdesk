@@ -1,0 +1,9 @@
+<dvtablesearchentity dvtablesearchentityid="8d1b8810-3df3-f111-84ea-e4fade5674e3">
+  <dvtablesearch>
+    <dvtablesearchid>8c1b8810-3df3-f111-84ea-e4fade5674e3</dvtablesearchid>
+  </dvtablesearch>
+  <entitylogicalname>hd_ticket</entitylogicalname>
+  <iscustomizable>1</iscustomizable>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</dvtablesearchentity>

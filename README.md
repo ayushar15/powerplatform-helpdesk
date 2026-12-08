@@ -23,7 +23,7 @@ An end-to-end IT ticketing system built on **Microsoft Power Platform**: employe
 ## ✨ Features
 
 **Employee Portal – Canvas app**
-- Employees see **only their own tickets** (filtered by the signed-in user) with search and newest-first sorting
+- Employees see **only their own tickets** (filtered by the signed-in user) with search and newest-first sorting – see the [Power Fx source](solution/canvas-src/HelpDeskEmployeePortal)
 - Simple new-ticket form: Title, Description, Priority, Category
 - Agent-only fields (Status, Resolution Notes, Due By) are hidden on new tickets and **read-only** for employees
 
@@ -60,7 +60,12 @@ An end-to-end IT ticketing system built on **Microsoft Power Platform**: employe
 
 ```
 powerplatform-helpdesk/
-├── solution/HelpDesk/     # Unpacked solution source (via Power Platform CLI)
+├── solution/
+│   ├── HelpDesk/          # Unpacked solution: tables, forms, views, apps, flows
+│   │   ├── customizations.xml
+│   │   ├── Workflows/     # Power Automate flow definitions (JSON)
+│   │   └── CanvasApps/    # Employee Portal app package
+│   └── canvas-src/        # Readable Power Fx source of the canvas app (.pa.yaml)
 ├── docs/
 │   ├── data-model.md      # Tables, columns, relationships
 │   └── screenshots/
