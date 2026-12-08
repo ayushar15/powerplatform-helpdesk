@@ -1,4 +1,4 @@
-# 🎫 IT Help Desk – Microsoft Power Platform Solution
+# IT Help Desk – Microsoft Power Platform Solution
 
 An end-to-end IT ticketing system built on **Microsoft Power Platform**: employees raise and track tickets in a **Canvas app**, IT agents manage them in a **Model-driven app**, **Power Automate** sends notifications, and all data lives in **Dataverse**. The whole solution is source-controlled in this repo.
 
@@ -8,7 +8,7 @@ An end-to-end IT ticketing system built on **Microsoft Power Platform**: employe
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 | Agent Console (Model-driven) | Employee Portal (Canvas) |
 |---|---|
@@ -20,7 +20,7 @@ An end-to-end IT ticketing system built on **Microsoft Power Platform**: employe
 
 ---
 
-## ✨ Features
+## Features
 
 **Employee Portal – Canvas app**
 - Employees see **only their own tickets** (filtered by the signed-in user) with search and newest-first sorting – see the [Power Fx source](solution/canvas-src/HelpDeskEmployeePortal)
@@ -41,7 +41,7 @@ An end-to-end IT ticketing system built on **Microsoft Power Platform**: employe
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
  Employee ──► Canvas App (Employee Portal) ──┐
@@ -56,7 +56,7 @@ An end-to-end IT ticketing system built on **Microsoft Power Platform**: employe
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 powerplatform-helpdesk/
@@ -77,7 +77,7 @@ powerplatform-helpdesk/
 
 ---
 
-## 🚀 Installation
+## Installation
 
 **Option 1 – Import the packaged solution (quickest)**
 1. Download `HelpDesk_managed.zip` from the [Releases](../../releases) page
@@ -94,7 +94,7 @@ pac auth create --environment https://<your-org>.crm.dynamics.com
 
 ---
 
-## 🧠 What I Learned / Skills Demonstrated
+## What I Learned / Skills Demonstrated
 - Dataverse data modeling: custom tables, choices, lookups, autonumber columns, publisher prefixes
 - Canvas app development with **Power Fx** (`Filter`, `Search`, `Sort`, `User()`, form modes, display modes)
 - Model-driven app design: forms, views, site map navigation
@@ -103,7 +103,7 @@ pac auth create --environment https://<your-org>.crm.dynamics.com
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 - [ ] Status-change notification flow
 - [ ] Daily SLA escalation flow for overdue tickets
 - [ ] Security roles (Employee / Agent / Admin)
@@ -113,6 +113,6 @@ pac auth create --environment https://<your-org>.crm.dynamics.com
 
 ---
 
-## 👤 Author
+## Author
 **Ayushi Sharma** – M.S. Business Analytics & Information Management, University of Delaware
 [GitHub](https://github.com/ayushar15)
